@@ -260,7 +260,6 @@ select:focus,input:focus{border-color:#9460c5;box-shadow:0 0 0 4px #9460c51c}
       <div class="field">
         <label>Insurance Before NCD</label>
         <div class="moneyWrap"><span>RM</span><input id="insurance" type="number" value="0" min="0"></div>
-        <div class="hint">Auto ikut model/variant, boleh edit kalau actual berbeza.</div>
       </div>
       <div class="field">
         <label>NCD %</label>
@@ -450,7 +449,6 @@ function render(){
     </div>
 
     <div class="sectionTitle">Price Breakdown</div>
-    ${promo ? `<div class="hint">${promo}</div>` : ""}
     <div class="row"><span>Selling Price</span><strong>${rm(sellingPrice,true)}</strong></div>
     <div class="row"><span>Insurance Before NCD</span><strong>${rm(insuranceGross,true)}</strong></div>
     <div class="row"><span>NCD ${ncd.toFixed(2)}%</span><strong class="green">-${rm(ncdValue,true)}</strong></div>
